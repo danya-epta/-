@@ -1,0 +1,96 @@
+body{
+    background-color:rgb(36, 42, 49);
+    color:aliceblue;
+    margin: 0;
+}
+main{
+    display: flex;
+    height: 99vh;
+}
+.peoples{
+    width: 20%;
+    border: solid 1px rgb(0, 148, 0);
+    height: 100%;
+}
+.chats{
+    width: 60%;
+    border: solid 1px rgb(0, 148, 0);
+    height: 100%;
+    background-color:rgb(36, 42, 49);
+}
+.stickers{
+    width: 20%;
+    display: grid;
+    grid-template-columns: 1fr 1fr; 
+    gap: 0px;
+    border: solid 1px rgb(0, 148, 0);
+    height: 100%;
+}
+
+.stickers img{
+    display: block;
+    width: 100%;
+  height: auto;
+}
+
+div{
+    margin: 10px 5px ;
+    display: flex;
+    gap: 10px;
+    border: solid 1px rgb(0, 148, 0);
+    border-radius: 30px;
+}
+img{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+
+.red-background{
+    background-color: rgba(255, 48, 48, 0.534);
+}
+
+.purple-background{
+    background-color: rgb(120, 10, 223);
+}
+
+.aqua-background{
+background-color: aqua;
+}
+
+.chocolate-background{
+    background-color: chocolate;
+}
+
+.ping-background{
+    background-color: deeppink;
+}
+
+.message{
+    display: flex;
+    align-items: center;
+    width: 15%;
+    background-color: deeppink;
+}
+
+.message1{
+    display: flex;
+    align-items: center;
+    justify-self: end;
+    width: 15%;
+    background-color: rgb(120, 10, 223);
+}
+
+.panel{
+    display: flex;
+    align-items: center;
+    display: grid;
+    width: 70%;
+    height: 50px;
+    background-color: dimgrey;
+}
+
+.panel>div {
+
+}
+
